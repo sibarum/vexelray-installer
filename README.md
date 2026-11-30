@@ -34,7 +34,7 @@ End to end on Linux: `sh tests/linux-smoke.sh`.
 <plugin>
   <groupId>dev.vexelray.installer</groupId>
   <artifactId>installer-maven-plugin</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.4-SNAPSHOT</version>
   <executions><execution><goals><goal>generate</goal></goals></execution></executions>
   <configuration>
     <publisher>Example Inc</publisher>
@@ -113,7 +113,7 @@ Defaults come from the project: `id` = artifactId, `name` = project name, `descr
 
 ```
 mvn -pl installer-core package
-java -jar installer-core/target/installer-core-0.1.0-SNAPSHOT-cli.jar --config installer.json \
+java -jar installer-core/target/installer-core-*-cli.jar --config installer.json \
      --version 1.2.0 --out dist [--publish]
 ```
 
@@ -141,7 +141,7 @@ repo exactly as above. A suite names its members by their `installer.json`:
 ```
 
 ```
-java -jar installer-core/target/installer-core-0.1.0-SNAPSHOT-cli.jar --suite suite.json --out docs/install
+java -jar installer-core/target/installer-core-*-cli.jar --suite suite.json --out docs/install
 ```
 
 writes `install.ps1` and `README.md` (the install page), and needs neither the artifacts nor the network.
