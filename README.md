@@ -34,7 +34,7 @@ End to end on Linux: `sh tests/linux-smoke.sh`.
 <plugin>
   <groupId>dev.vexelray.installer</groupId>
   <artifactId>installer-maven-plugin</artifactId>
-  <version>0.1.4-SNAPSHOT</version>
+  <version>0.2.1-SNAPSHOT</version>
   <executions><execution><goals><goal>generate</goal></goals></execution></executions>
   <configuration>
     <publisher>Example Inc</publisher>

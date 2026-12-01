@@ -6,7 +6,7 @@
 
     <groupId>dev.vexelray.installer</groupId>
     <artifactId>vexelray-installer</artifactId>
-    <version>0.1.4-SNAPSHOT</version>
+    <version>0.2.1-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>vexelray-installer</name>
